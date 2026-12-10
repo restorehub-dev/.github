@@ -1,5 +1,5 @@
 # Reusable Python CI. Call with:
-#   uses: {{GH_ORG}}/.github/.github/workflows/reusable-python-ci.yml@main
+#   uses: restorehub-dev/.github/.github/workflows/reusable-python-ci.yml@main
 name: reusable-python-ci
 on:
   workflow_call:

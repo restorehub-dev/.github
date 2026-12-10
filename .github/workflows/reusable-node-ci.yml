@@ -1,7 +1,7 @@
 # Reusable Node CI. Call from another repo:
 #   jobs:
 #     ci:
-#       uses: {{GH_ORG}}/.github/.github/workflows/reusable-node-ci.yml@main
+#       uses: restorehub-dev/.github/.github/workflows/reusable-node-ci.yml@main
 #       with: { node-version: "20", run: "npm test" }
 name: reusable-node-ci
 on:

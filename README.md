@@ -1,6 +1,6 @@
 # .github
 
-[![ci](https://github.com/{{GH_ORG}}/.github/actions/workflows/ci.yml/badge.svg)](https://github.com/{{GH_ORG}}/.github/actions/workflows/ci.yml)
+[![ci](https://github.com/restorehub-dev/.github/actions/workflows/ci.yml/badge.svg)](https://github.com/restorehub-dev/.github/actions/workflows/ci.yml)
 
 Organization defaults for Restore Hub:
 
@@ -12,8 +12,8 @@ Organization defaults for Restore Hub:
 ```yaml
 jobs:
   ci:
-    uses: {{GH_ORG}}/.github/.github/workflows/reusable-node-ci.yml@main
+    uses: restorehub-dev/.github/.github/workflows/reusable-node-ci.yml@main
     with: { node-version: "20", run: "npm test" }
 ```
 
-Replace `{{GH_ORG}}` with the GitHub organization name before publishing.
+GitHub organization: `restorehub-dev`.
