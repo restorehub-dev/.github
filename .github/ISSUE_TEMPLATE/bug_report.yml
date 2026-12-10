@@ -1,0 +1,15 @@
+name: Bug report
+description: Something in this repo does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: Include the request and response (remove your API key). }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What did you expect }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version, description: Package or commit version, runtime version }
